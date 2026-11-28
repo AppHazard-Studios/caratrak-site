@@ -1,6 +1,6 @@
 ---
 title: Terms of Use
-description: The terms for using CaraTrak and CaraTrak Pro, including subscriptions and driving safety.
+description: "The terms for using CaraTrak and CaraTrak Pro, including subscriptions and driving safety."
 permalink: /terms/
 ---
 
@@ -26,11 +26,10 @@ or reverse-engineer the App, except where the law allows it.
 
 ## 3. What the App does
 
-The App records trips by GPS or from odometer readings you enter, counts the distance toward service reminders you set,
-and keeps a logbook of your trips and services. It depends on iOS, on your iPhone's location, motion and
-notification settings, and on iCloud for syncing, all of which are provided by Apple and can change or be unavailable.
-We work to keep the App working with them, but we can't guarantee it will always work on every device or version of
-iOS.
+The App records trips by GPS once you start them, or from odometer readings you enter, counts the distance toward
+service reminders you set, and keeps a logbook of your trips and services. It depends on iOS, your iPhone's settings
+and iCloud, which are provided by Apple and can change or be unavailable. We work to keep the App working with them,
+but we can't guarantee it will always work on every device or version of iOS.
 
 ## 4. Driving safety
 
@@ -39,42 +38,37 @@ when you've stopped somewhere safe, and always obey the road rules. You're respo
 
 ## 5. Estimates, reminders and records
 
-Distances, durations, routes and trip records are estimates. GPS and motion readings can be inaccurate or missing,
-for example in tunnels, in remote areas, or when your iPhone's settings limit them, and a trip may start or end later or
-earlier than you'd expect. Service reminders depend on the schedules and readings you enter, and may not appear if
-notifications are off or the App can't run. The App is a convenience. It isn't a substitute for the manufacturer's
-service schedule, for servicing and inspections by a qualified professional, for checking your vehicle and caravan
-before you travel, or for any record or check the law requires, such as roadworthiness, registration, weight or
-logbook obligations. You're responsible for keeping your vehicles safe and legal.
+Distances, routes and trip records are estimates. GPS and motion readings can be inaccurate or missing, for example
+in tunnels or remote areas, and a trip may end earlier or later than you'd expect. Service reminders depend on the
+schedules and readings you enter, and may not appear if notifications are off. The App isn't a substitute for the
+manufacturer's service schedule, for servicing by a qualified professional, for checking your vehicles before you
+travel, or for any record or check the law requires. You're responsible for keeping your vehicles safe and legal.
 
 ## 6. CaraTrak Pro
 
-The App is free to start. Some features, such as unlimited service reminders, more than one active vehicle, CSV export
-and Smart Trip Detection, need CaraTrak Pro. CaraTrak Pro is sold in the App through the App Store as:
+The App is free for 1 vehicle and 5 service reminders. CaraTrak Pro adds unlimited service reminders, multiple
+vehicles, CSV export and Smart Trip Detection. It's sold in the App through the App Store as:
 
 - **CaraTrak Pro (Monthly):** an auto-renewing subscription, billed monthly;
 - **CaraTrak Pro (Annual):** an auto-renewing subscription, billed yearly;
 - **Lifetime:** a one-time purchase.
 
-Prices are shown in your local currency before you buy and may vary by country. New subscribers may be offered a free
-trial of a subscription. If one is available, its length is shown before you subscribe, and it's offered once for each
-Apple Account.
+Prices are shown in your local currency before you buy and may vary by country. If a free trial is offered, its
+length is shown before you subscribe.
 
 For the Monthly and Annual subscriptions:
 
-- Payment is charged to your Apple Account when you confirm the purchase, or at the end of a free trial if you've
-  been offered one and haven't cancelled.
+- Payment is charged to your Apple Account when you confirm the purchase, or when a free trial ends.
 - The subscription renews automatically for the same period unless you cancel it at least 24 hours before the end of
   the current period. Your Apple Account is charged for the renewal within the 24 hours before the period ends.
 - You can manage or cancel the subscription in the App (**Settings**, then **Manage Subscription**) or in your
   iPhone's Settings (your name, then **Subscriptions**). If you cancel, CaraTrak Pro stays on until the end of the
-  period you've paid for. If you cancel during a free trial, you lose access when the trial ends.
+  period you've paid for, or the free trial ends.
 - If the price changes, Apple will tell you in advance and, where required, ask you to agree.
 
-The Lifetime purchase gives you CaraTrak Pro for as long as the App is available to your Apple Account, with no
-renewal and nothing to cancel. Purchases can be restored on your devices with **Restore Purchases**. Apple handles all
-payments and refunds under its own terms. To ask for a refund, go to
-[reportaproblem.apple.com](https://reportaproblem.apple.com).
+Lifetime gives you CaraTrak Pro for as long as the App is available to your Apple Account. Purchases can be restored
+on your devices with **Restore Purchases**. Apple handles all payments and refunds under its own terms. To ask for a
+refund, go to [reportaproblem.apple.com](https://reportaproblem.apple.com).
 
 ## 7. Privacy
 
@@ -83,9 +77,8 @@ explains how the App and this website handle information.
 
 ## 8. Your data
 
-Your trips, vehicles and service records are yours. They're stored on your iPhone and in your iCloud, and you're
-responsible for them. Keep your own backups, such as with the App's Vehicle Transfer export or CSV export, because we
-can't recover data that has been deleted from your devices and iCloud.
+Your trips, vehicles and service records are yours, stored on your iPhone and in your iCloud. Keep your own copies,
+for example with **Export Vehicles**: we can't recover data deleted from your devices and iCloud.
 
 ## 9. Intellectual property
 

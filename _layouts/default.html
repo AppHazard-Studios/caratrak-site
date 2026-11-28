@@ -20,7 +20,7 @@
   <meta property="og:description" content="{{ page_desc | escape }}">
   <meta property="og:url" content="{{ canonical }}">
   <meta property="og:image" content="{{ share_image }}">
-  <meta property="og:image:alt" content="CaraTrak's icon: a caravan symbol in electric blue on mint green">
+  <meta property="og:image:alt" content="CaraTrak's icon: a caravan drawn as a route line, with a map pin, in blue on mint">
   <meta property="og:locale" content="en_AU">
   <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="{% if page.kind == 'home' %}{{ site.tagline }}{% else %}{{ page_title }}{% endif %}">
@@ -80,14 +80,10 @@
       display: inline-block; margin-top: 30px; padding: 13px 26px; border-radius: 999px;
       background: var(--button); color: var(--button-text); font-weight: 600; font-size: 17px; text-decoration: none;
     }
+    a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
     /* Not a link until app_store_url is set: it reads as a status, not a button. */
-    .store:focus-visible, a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
     .store.soon { background: transparent; color: var(--muted); border: 1.5px solid var(--line); cursor: default; }
     .hero .meta { color: var(--muted); font-size: 15px; margin-top: 14px; }
-    .features { list-style: none; padding: 0; margin: 12px 0 0; display: grid; gap: 14px; }
-    .features li { margin: 0; background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 16px 20px; }
-    .features h2 { font-size: 18px; margin: 0 0 4px; }
-    .features p { margin: 0; color: var(--muted); font-size: 16px; }
     .contact { text-align: center; color: var(--muted); font-size: 16px; margin: 28px 0 0; }
 
     footer.site { color: var(--muted); font-size: 14px; padding-top: 28px; padding-bottom: 44px; }

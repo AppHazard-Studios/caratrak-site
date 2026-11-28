@@ -1,6 +1,6 @@
 ---
 title: Privacy Policy
-description: CaraTrak keeps your trips on your iPhone and in your own iCloud. We run no servers and collect no personal information. How the app and this website handle your information.
+description: "CaraTrak keeps your trips on your iPhone and in your own iCloud. We collect no personal information. How the app and this website handle your information."
 permalink: /privacy/
 ---
 
@@ -13,9 +13,8 @@ app for iPhone (the "App") and this website (the "Site").
 
 <div class="summary" markdown="1">
 **Summary.** We don't collect personal information through the App. There's no account, no analytics, no advertising
-and no tracking. Your location is used to record a trip's route and distance, and it's kept on your iPhone and in your
-own private iCloud, not on any server of ours. Motion & Fitness is used on your iPhone only, to tell when you've left
-your vehicle, and is never stored or sent.
+and no tracking. Your trips, including their routes, stay on your iPhone and in your own private iCloud, where we
+can't see them.
 </div>
 
 ## Who we are
@@ -33,47 +32,39 @@ We receive personal information only if you choose to email us (see [If you cont
 
 ## Information stored on your device and in your iCloud
 
-To work, the App keeps your data on your iPhone. It includes:
+To work, the App keeps on your iPhone:
 
-- your vehicles: names, icons, and odometer readings;
-- your trips: start and end times, distance, odometer readings, titles and notes, and, for trips recorded by GPS, the
-  route (the locations along the way);
+- your vehicles: names, icons and odometer readings;
+- your trips: times, distance, odometer readings, titles and notes, and, for trips recorded by GPS, the route;
 - your service reminders and service history;
 - your settings, and whether you have CaraTrak Pro.
 
-If you're signed in to iCloud and iCloud is available to the App, this data is also synced through your own private
-iCloud storage (Apple's CloudKit), so it appears on your other devices and is kept if you replace your iPhone. That
-copy sits in your private iCloud area, under your Apple Account. It isn't sent to us, and we can't see or access it.
-How iCloud treats your data is covered by [Apple's Privacy Policy](https://www.apple.com/legal/privacy/). If iCloud
-isn't available, the App keeps your data on your iPhone only.
-
-Like other app data, this information may be included in your iPhone's backups. Deleting the App deletes the copy on
-your iPhone.
+If iCloud is available, the App also syncs this data through your own private iCloud database (Apple's CloudKit), so
+it appears on your other devices. It's stored under your Apple Account. It isn't sent to us, and we can't access it.
+Like other app data, it may also be included in your iPhone's backups.
 
 ## Location
 
-The App uses your iPhone's location to record a trip's route and distance. It does this **only while a trip is being
-recorded**. To keep a trip recording when you switch to another app or lock your screen, the App can ask for "Always"
-location access; "While Using" access records while the App is open.
+The App uses your location only while a trip is recording, to record its route and distance. Recording carries on when
+you switch apps or lock your iPhone, with "While Using the App" or "Always" location access.
 
-If you turn on **Smart Trip Detection** (a CaraTrak Pro feature), the App also watches for significant changes in your
-location in the background, only to notice when you're driving and offer to start a trip. It sends you a notification
-to tap; it doesn't start a trip by itself, and it doesn't save the locations it checks.
+If you turn on Smart Trip Detection (CaraTrak Pro), the App also checks for significant changes in your location in the
+background, to notice when you're driving and offer to start a trip. This needs "Always" access. It doesn't start a
+trip by itself, and it doesn't save the locations it checks.
 
-Locations are never sent to us. Recorded routes are stored as described above. You can turn location off for the App
-at any time in your iPhone's Settings; without it, you can still log trips by odometer or distance.
+Locations are never sent to us. You can turn location off for the App in your iPhone's Settings and still log trips by
+hand.
 
 ## Motion & Fitness
 
-If you allow it, the App uses Motion & Fitness to tell when you've left your vehicle, so a trip ends where you
-parked. This is worked out on your iPhone. Motion data is never stored and never sent to us or to anyone else. If you
-don't allow it, trips still end after the vehicle has been stopped for the time you choose.
+If you allow it, the App uses Motion & Fitness to tell when you've walked away from your parked vehicle, so a trip ends
+where you parked. This is worked out on your iPhone. Motion data is never stored or sent to anyone.
 
 ## Notifications
 
-The App can send notifications when a trip ends and when a service is coming up or due, and, if you turn on Smart Trip
-Detection, a suggestion to start a trip. These are local notifications created by the App on your iPhone. They don't
-come from our servers. You can turn them off in your iPhone's Settings.
+The App sends notifications when a service is coming up or due, when a trip is saved and, with Smart Trip Detection,
+to offer to start a trip. They're created on your iPhone, not sent from a server. You can turn them off in your
+iPhone's Settings.
 
 ## Information shared with Apple
 
@@ -81,28 +72,19 @@ Some features of the App use Apple's services. When they do, Apple receives the 
 [Apple's Privacy Policy](https://www.apple.com/legal/privacy/) applies.
 
 - **iCloud.** Syncing, described above.
-- **Maps.** The route maps in the App and on share cards are provided by Apple Maps, which receives the map
-  area it's asked to show.
+- **Maps.** Route maps are drawn by Apple Maps, which receives the map area it's asked to show.
 - **Purchases.** CaraTrak Pro is bought, restored and managed through the App Store, and Apple processes the payment.
   We don't receive your name, your payment details or your Apple Account. The App only learns whether you have
   CaraTrak Pro.
 
-## Sharing and exporting your data
+## How we use and share information
 
-You decide what leaves your iPhone. The App can create a share card (an image of a trip's route, distance and date),
-a CSV file of your trips or service logbook, and a vehicle transfer file, and open the iPhone's share sheet so you can
-send it where you choose. We don't see what you share.
-
-## How we use information
-
-The App uses the information on your device only to provide its features, such as recording trips, counting distance
-toward your services and sending reminders. We use emails you send us only to reply to you. We don't use any
-information for marketing or advertising.
-
-## How we share information
-
-We don't sell, rent or share personal information. We would disclose an email you sent us only if the law required
+The App uses the information on your device only to provide its features, such as recording trips and sending
+reminders. We use emails you send us only to reply to you. We don't use any information for marketing or advertising.
+We don't sell, rent or share personal information, and would disclose an email you sent us only if the law required
 us to.
+
+When you share a trip card, a CSV file or a vehicle transfer file, you choose where it goes. We don't see it.
 
 ## If you contact us
 
@@ -117,13 +99,11 @@ for as long as we need them to help you, and we'll delete them if you ask.
 
 ## Exporting and deleting your data
 
-- **Export:** in the App, tap **Settings**, then **Export CSV** (a CaraTrak Pro feature) for a trip history or service
-  logbook, or use **Vehicle Transfer**, then **Export** for a full copy of a vehicle's history.
-- **Delete:** delete a trip from the **Trips** tab, or delete a vehicle (which permanently deletes its trips and
-  services) with **Edit Vehicle**, then **Delete Vehicle**. When iCloud sync is on, deletions sync to your iCloud copy. To delete the
-  App's data from iCloud entirely, go to your iPhone's **Settings**, tap your name, then **iCloud**, then the option to manage
-  storage, choose CaraTrak, and delete its data. Deleting the App removes the copy on your
-  iPhone.
+- **Export:** in the App's **Settings**, tap **Export Vehicles** for a full copy of a vehicle's history, or **Export
+  CSV** (CaraTrak Pro) for your trips or service logbook.
+- **Delete:** swipe left on a trip to delete it, or delete a vehicle and all its trips and services with **Edit
+  Vehicle**, then **Delete Vehicle**. Deletions sync to your iCloud. To remove the App's data from iCloud entirely, open
+  your iPhone's **Settings**, tap your name, then **iCloud**, manage your storage, and delete CaraTrak's data.
 
 ## Security
 
@@ -137,8 +117,8 @@ to or restrict how it's used, and to receive a copy of it. These rights come fro
 1988, the EU and UK General Data Protection Regulation (GDPR) and the California Consumer Privacy Act (CCPA).
 
 Because we don't collect personal information through the App, the only personal information we may hold is email
-you've sent us. To make a request about it, email us and we'll respond within 30 days. You control the information on
-your device and in your iCloud yourself, as described above.
+you've sent us. To make a request about it, email us and we'll respond within 30 days. You control the information in
+the App yourself, as described above.
 
 - **EEA and UK:** our legal basis for handling your emails is our legitimate interest in replying to you.
 - **California:** we don't sell or share personal information, as the CCPA defines those terms.
