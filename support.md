@@ -51,7 +51,9 @@ Distance reminders count the trips you record or log, so keep your trips up to d
 ## Restore CaraTrak Pro
 
 On a new iPhone, or after reinstalling CaraTrak: tap **Settings**, then **Upgrade to CaraTrak Pro**, then **Restore
-Purchases**. Use the Apple Account you bought it with.
+Purchases**. Use the Apple Account you bought it with. CaraTrak Pro is shared with your Family Sharing group.
+
+To use an offer code, tap **Settings**, then **Redeem Code**.
 
 ## Cancel CaraTrak Pro
 
