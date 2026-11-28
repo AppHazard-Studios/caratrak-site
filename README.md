@@ -1,0 +1,3 @@
+# CaraTrak: public pages
+
+The public website for **CaraTrak**, an iPhone app by AppHazard Studios that records caravan, camper and motorhome trips and reminds owners when servicing is due. It holds only the pages the App Store and the app link to (home, privacy, terms, support), built by GitHub Pages with Jekyll from `_config.yml`, `_layouts/default.html` and `assets/`; the front page's App Store button reads `app_store_url` in `_config.yml`. Publishing notes are in [`PUBLISH.md`](PUBLISH.md). Keep the privacy policy and support pages true to the app. Contact: [apphazardstudios@gmail.com](mailto:apphazardstudios@gmail.com). © AppHazard Studios.
