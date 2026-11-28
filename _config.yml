@@ -1,7 +1,7 @@
 # CaraTrak's public pages (privacy, terms, support), built by GitHub Pages with Jekyll.
 # The repository is "caratrak-site"; if it is renamed, change baseurl to "/<its name>" (PUBLISH.md, step 4).
 title: CaraTrak
-tagline: CaraTrak: Caravan Trips and Service Reminders
+tagline: "CaraTrak: Caravan Trips and Service Reminders"
 description: Record caravan, camper and motorhome trips and get reminded when servicing is due. CaraTrak for iPhone, by AppHazard Studios.
 # The App Store link for the front page's button. Empty shows "Coming soon to the App Store".
 # Once the app record exists, paste its link here (https://apps.apple.com/app/id<number>), commit and push.
