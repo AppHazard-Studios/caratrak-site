@@ -6,7 +6,7 @@ permalink: /privacy/
 
 # Privacy Policy
 
-<p class="updated">Last updated: 28 November 2026</p>
+<p class="updated">Last updated: 29 November 2026</p>
 
 This Privacy Policy explains how AppHazard Studios ("we", "us" or "our") handles information when you use the CaraTrak
 app for iPhone (the "App") and this website (the "Site").
@@ -73,6 +73,9 @@ Some features of the App use Apple's services. When they do, Apple receives the 
 
 - **iCloud.** Syncing, described above.
 - **Maps.** Route maps are drawn by Apple Maps, which receives the map area it's asked to show.
+- **Place names.** To name the state or territory a trip started and ended in (for milestones such as "First trip
+  in Queensland"), the App asks Apple Maps for the place at those two points. Apple receives the two locations; the
+  App keeps only the state or territory's name, on your iPhone.
 - **Purchases.** CaraTrak Pro is bought, restored and managed through the App Store, and Apple processes the payment.
   We don't receive your name, your payment details or your Apple Account. The App only learns whether you have
   CaraTrak Pro.
