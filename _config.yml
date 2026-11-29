@@ -2,7 +2,7 @@
 # The repository is "caratrak-site"; if it is renamed, change baseurl to "/<its name>" (PUBLISH.md, step 4).
 title: CaraTrak
 tagline: "CaraTrak: Caravan Trips and Service Reminders"
-description: "Counts your caravan's kilometres and reminds you when servicing is due. A caravan logbook for iPhone, by AppHazard Studios."
+description: "Your caravan's logbook: it records every trip, keeps the van's kilometres, and tells you when something's due. For iPhone, by AppHazard Studios."
 # The App Store link for the front page's button. Empty shows "Coming soon to the App Store".
 # Once the app record exists, paste its link here (https://apps.apple.com/app/id<number>), commit and push.
 app_store_url: ""
