@@ -1,6 +1,6 @@
 ---
 title: Support
-description: "Set up CaraTrak, record trips, sync with iCloud, move a vehicle to another iPhone, restore or cancel CaraTrak Pro, and contact us."
+description: "Set up CaraTrak, record trips, add reminders, sync with iCloud, move a vehicle to another iPhone, restore or cancel CaraTrak Pro, and contact us."
 permalink: /support/
 ---
 
@@ -8,27 +8,29 @@ permalink: /support/
 
 ## Set up CaraTrak
 
-1. Open CaraTrak and follow the set-up. Name your caravan, then allow notifications, location and Motion & Fitness
-   when asked.
-2. On **Home**, tap **Start Trip** when you set off. To log a trip from your odometer instead, tap **+** in **Trips**.
-3. In **Services**, tap **+** to add a service, then **Choose a Template** to pick from 70+ ready-made services.
+1. Open CaraTrak and follow the set-up. Name your caravan, then allow location, notifications and Motion & Fitness,
+   one at a time. For location, choose **Allow While Using App**: it records with the screen off too.
+2. Tap **Start Trip** in the bar above the tabs when you set off. To log a past trip from your odometer instead, tap
+   **+** in **Trips**.
+3. In **Reminders**, tap **+** and pick from 70+ ready-made reminders, or tap **+** again to make your own.
 
 CaraTrak needs iOS 27 or later.
 
 ## How trips start and end
 
-A trip starts when you tap **Start Trip**. With CaraTrak Pro, **Smart Trip Detection** notices when you're driving and
-sends "On the move?". Tap it to start the trip. CaraTrak never starts a trip by itself.
+A trip starts when you tap **Start Trip**. With CaraTrak Pro, **Drive Detection** notices when you start driving and
+asks, "On the move?". Tap it to record the trip. CaraTrak never starts a trip by itself.
 
 A trip ends by itself when you walk away from your parked vehicle, or once it's been stopped for the time you choose in
 **Settings**, **End a Stopped Trip After**. Walking away needs Motion & Fitness: tap **Turn On Motion & Fitness** in
-**Settings**. You can also tap **End Trip**.
+**Settings**. You can also tap **End** in the trip bar.
 
 ## If a trip doesn't record
 
 A trip keeps recording when you switch apps or lock your iPhone, with location set to **While Using the App** or
 **Always**. To check, open your iPhone's **Settings**, tap **Privacy & Security**, **Location Services**, then
-**CaraTrak**. Smart Trip Detection needs **Always**: tap **Set Location to Always** in CaraTrak's **Settings**.
+**CaraTrak**. **Always** isn't needed to record. It lets CaraTrak finish a trip iOS closed, and run Drive Detection:
+tap **Always Allow Location** under **Trips** in CaraTrak's **Settings**.
 
 ## Sync with iCloud
 
@@ -41,16 +43,16 @@ In **Settings**, tap **Export Vehicles**, choose the vehicles and share the file
 Vehicles** and pick the file. Imports add to what's there and never overwrite it. This is free, so you can hand a
 vehicle's full history to the person who buys it.
 
-With CaraTrak Pro, **Export CSV** saves your trips or service logbook as a spreadsheet.
+With CaraTrak Pro, **Export CSV** saves your trips or Service History as a spreadsheet.
 
-## If service reminders don't appear
+## If reminders don't appear
 
 Open your iPhone's **Settings**, tap **Notifications**, then **CaraTrak**, and turn on **Allow Notifications**.
 Distance reminders count the trips you record or log, so keep your trips up to date.
 
 ## Restore CaraTrak Pro
 
-On a new iPhone, or after reinstalling CaraTrak: tap **Settings**, then **Upgrade to CaraTrak Pro**, then **Restore
+On a new iPhone, or after reinstalling CaraTrak: tap **Settings**, then **CaraTrak Pro**, then **Restore
 Purchases**. Use the Apple Account you bought it with. CaraTrak Pro is shared with your Family Sharing group.
 
 To use an offer code, tap **Settings**, then **Redeem Code**.

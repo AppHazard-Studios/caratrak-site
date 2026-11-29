@@ -6,7 +6,7 @@ permalink: /terms/
 
 # Terms of Use
 
-<p class="updated">Last updated: 28 November 2026</p>
+<p class="updated">Last updated: 30 November 2026</p>
 
 These Terms of Use ("Terms") are an agreement between you and AppHazard Studios ("we", "us" or "our"), an independent
 developer based in Australia. They apply to the CaraTrak app for iPhone (the "App"), including CaraTrak Pro. By
@@ -26,8 +26,8 @@ or reverse-engineer the App, except where the law allows it.
 
 ## 3. What the App does
 
-The App records trips by GPS once you start them, or from odometer readings you enter, counts the distance toward
-service reminders you set, and keeps a logbook of your trips and services. It depends on iOS, your iPhone's settings
+The App records trips by GPS once you start them, or from odometer readings you enter, adds the distance to the
+vehicle's odometer for the reminders you set, and keeps a logbook of your trips and the services you mark as done. It depends on iOS, your iPhone's settings
 and iCloud, which are provided by Apple and can change or be unavailable. We work to keep the App working with them,
 but we can't guarantee it will always work on every device or version of iOS.
 
@@ -46,8 +46,8 @@ travel, or for any record or check the law requires. You're responsible for keep
 
 ## 6. CaraTrak Pro
 
-The App is free for 1 vehicle and 5 service reminders. CaraTrak Pro adds unlimited service reminders, multiple
-vehicles, CSV export and Smart Trip Detection. It's sold in the App through the App Store as:
+The App is free for 1 vehicle and 5 reminders. CaraTrak Pro adds all your vehicles, unlimited reminders, Drive
+Detection and spreadsheet (CSV) export. It's sold in the App through the App Store as:
 
 - **CaraTrak Pro (Monthly):** an auto-renewing subscription, billed monthly;
 - **CaraTrak Pro (Annual):** an auto-renewing subscription, billed yearly;

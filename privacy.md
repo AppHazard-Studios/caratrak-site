@@ -6,7 +6,7 @@ permalink: /privacy/
 
 # Privacy Policy
 
-<p class="updated">Last updated: 29 November 2026</p>
+<p class="updated">Last updated: 30 November 2026</p>
 
 This Privacy Policy explains how AppHazard Studios ("we", "us" or "our") handles information when you use the CaraTrak
 app for iPhone (the "App") and this website (the "Site").
@@ -36,7 +36,7 @@ To work, the App keeps on your iPhone:
 
 - your vehicles: names, icons and odometer readings;
 - your trips: times, distance, odometer readings, titles and notes, and, for trips recorded by GPS, the route;
-- your service reminders and service history;
+- your reminders and Service History;
 - your settings, and whether you have CaraTrak Pro.
 
 If iCloud is available, the App also syncs this data through your own private iCloud database (Apple's CloudKit), so
@@ -48,8 +48,8 @@ Like other app data, it may also be included in your iPhone's backups.
 The App uses your location only while a trip is recording, to record its route and distance. Recording carries on when
 you switch apps or lock your iPhone, with "While Using the App" or "Always" location access.
 
-If you turn on Smart Trip Detection (CaraTrak Pro), the App also checks for significant changes in your location in the
-background, to notice when you're driving and offer to start a trip. This needs "Always" access. It doesn't start a
+If you turn on Drive Detection (CaraTrak Pro), the App also checks for significant changes in your location in the
+background, to notice when you start driving and ask whether to record the trip. This needs "Always" access. It doesn't start a
 trip by itself, and it doesn't save the locations it checks.
 
 Locations are never sent to us. You can turn location off for the App in your iPhone's Settings and still log trips by
@@ -62,8 +62,8 @@ where you parked. This is worked out on your iPhone. Motion data is never stored
 
 ## Notifications
 
-The App sends notifications when a service is coming up or due, when a trip is saved and, with Smart Trip Detection,
-to offer to start a trip. They're created on your iPhone, not sent from a server. You can turn them off in your
+The App sends notifications when a reminder is due soon or due, when a trip is saved and, with Drive Detection, to
+ask whether to record a trip. They're created on your iPhone, not sent from a server. You can turn them off in your
 iPhone's Settings.
 
 ## Information shared with Apple
@@ -103,8 +103,8 @@ for as long as we need them to help you, and we'll delete them if you ask.
 ## Exporting and deleting your data
 
 - **Export:** in the App's **Settings**, tap **Export Vehicles** for a full copy of a vehicle's history, or **Export
-  CSV** (CaraTrak Pro) for your trips or service logbook.
-- **Delete:** swipe left on a trip to delete it, or delete a vehicle and all its trips and services with **Edit
+  CSV** (CaraTrak Pro) for your trips or Service History.
+- **Delete:** swipe left on a trip to delete it, or delete a vehicle and all its trips and reminders with **Edit
   Vehicle**, then **Delete Vehicle**. Deletions sync to your iCloud. To remove the App's data from iCloud entirely, open
   your iPhone's **Settings**, tap your name, then **iCloud**, manage your storage, and delete CaraTrak's data.
 
