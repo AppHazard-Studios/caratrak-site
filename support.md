@@ -11,7 +11,7 @@ permalink: /support/
 1. Open CaraTrak and follow the set-up. Name your caravan, then allow notifications, location and Motion & Fitness
    when asked.
 2. On **Home**, tap **Start Trip** when you set off. To log a trip from your odometer instead, tap **+** in **Trips**.
-3. In **Services**, tap **+** to add a reminder, then **Choose a Template** to pick from 69 common services.
+3. In **Services**, tap **+** to add a service, then **Choose a Template** to pick from 70+ ready-made services.
 
 CaraTrak needs iOS 27 or later.
 
@@ -28,7 +28,7 @@ A trip ends by itself when you walk away from your parked vehicle, or once it's 
 
 A trip keeps recording when you switch apps or lock your iPhone, with location set to **While Using the App** or
 **Always**. To check, open your iPhone's **Settings**, tap **Privacy & Security**, **Location Services**, then
-**CaraTrak**. Smart Trip Detection needs **Always**: tap **Enable “Always” Location Access** in CaraTrak's **Settings**.
+**CaraTrak**. Smart Trip Detection needs **Always**: tap **Set Location to Always** in CaraTrak's **Settings**.
 
 ## Sync with iCloud
 
